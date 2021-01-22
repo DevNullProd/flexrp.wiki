@@ -1,4 +1,8 @@
-# These are all the edge cases which FleXRP needs to address
+# FleXRP edge cases
+
+These are all the edge cases pertaining to user input validation and other scenarios which FleXRP address.
+
+This is a **comprehensive list**, all permutations of valid and invalid scenarios have been accounted for such that no unexpected situations can occur.
 
 ## Insecure system
 
