@@ -8,4 +8,4 @@
 - [X] Address electron security checklist
 - [X] Polish the UI/UX such that it is appealing for the end user
 - [X] Modularize/organize/cleanup project
-- [ ] Version 2.0 
+- [X] Version 2.0 
